@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/statusbadge.tsx","./src/hooks/usemonitorstream.ts","./src/pages/aboutpage.tsx","./src/pages/datasetanalysispage.tsx","./src/pages/imageanalysispage.tsx","./src/pages/livemonitoringpage.tsx","./src/pages/modelanalyticspage.tsx","./src/pages/overviewpage.tsx"],"version":"5.9.3"}

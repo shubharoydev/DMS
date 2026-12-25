@@ -1,0 +1,1 @@
+DMS research prototype artifacts. YOLO classes: Open Eye, Closed Eye, Cigarette, Phone, Seatbelt. Yawning is a separate image classifier. Seatbelt-object detection does not verify correct wearing. Review quarantine_manifest.csv before any future dataset expansion.
